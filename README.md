@@ -32,7 +32,7 @@ shumbely — формирующийся общий контекст распре
 | `CIO` | Архитектура экосистемы, согласованность узлов и Workflow |
 | `CEO` | Бизнес-процессы и общая организация деятельности; роль зарезервирована, реализация агента отложена |
 | `designer` | Проектирование |
-| `ai-ingeneur` | AI-инженерия |
+| `ai-engineer` | AI-инженерия |
 | `sysadmin` | Системная инфраструктура и эксплуатация |
 | `product-manager` | Управление продуктом |
 | `developer` | Разработка |
@@ -66,7 +66,7 @@ flowchart TB
     S --- CIO
     S --- CEO
 
-    AI["ai-ingeneur"]
+    AI["ai-engineer"]
     SA["sysadmin"]
     D["designer"]
     PM["product-manager"]
